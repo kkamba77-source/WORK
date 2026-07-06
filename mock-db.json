@@ -1,0 +1,72 @@
+{
+  "users": [
+    {
+      "user_id": "U001",
+      "login_id": "admin",
+      "password_hash": "admin123",
+      "role": "ADMIN"
+    },
+    {
+      "user_id": "U002",
+      "login_id": "viewer",
+      "password_hash": "viewer123",
+      "role": "VIEWER"
+    }
+  ],
+  "events": [
+    {
+      "event_id": "E001",
+      "event_name": "2026 런칭 컨퍼런스",
+      "client": "테크스타트업",
+      "start_date": "2026-08-01",
+      "end_date": "2026-08-05",
+      "budget": 50000000,
+      "status": "준비"
+    },
+    {
+      "event_id": "E002",
+      "event_name": "영화의전당 행사",
+      "client": "BEOPLE ",
+      "start_date": "2026-07-18",
+      "end_date": "2026-07-19",
+      "budget": 15000000,
+      "status": "준비"
+    }
+  ],
+  "contacts": [
+    {
+      "contact_id": "C001",
+      "name": "김팀장",
+      "role_type": "내부",
+      "phone": "010-1234-5678",
+      "email": "kim@example.com"
+    },
+    {
+      "contact_id": "C002",
+      "name": "이프리",
+      "role_type": "프리랜서",
+      "phone": "010-9876-5432",
+      "email": "lee@example.com"
+    }
+  ],
+  "tasks": [
+    {
+      "task_id": "T001",
+      "event_id": "E001",
+      "title": "대관 계약 완료",
+      "assignee_id": "C001",
+      "due_date": "2026-07-15",
+      "status": "TODO",
+      "completed_at": null
+    },
+    {
+      "task_id": "T002",
+      "event_id": "E001",
+      "title": "케이터링 업체 선정",
+      "assignee_id": "C002",
+      "due_date": "2026-07-18",
+      "status": "TODO",
+      "completed_at": null
+    }
+  ]
+}
